@@ -1,5 +1,6 @@
 <<<<<<< HEAD
 # ResQ - Ocean Safety Platform
+Link- https://ocean-res-q.vercel.app/
 
 A comprehensive full-stack application for crowdsourced ocean hazard reporting and social media analytics.
 
