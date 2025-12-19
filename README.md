@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ResQ - Ocean Safety Platform
 
 A comprehensive full-stack application for crowdsourced ocean hazard reporting and social media analytics.
@@ -235,3 +236,6 @@ For support and questions:
 - Tailwind CSS for the utility-first CSS framework
 - MongoDB team for the database solution
 - All contributors and beta testers
+=======
+# OceanResq
+>>>>>>> cae8af342d6e2647473106c7644c6fe3d4b29b38
